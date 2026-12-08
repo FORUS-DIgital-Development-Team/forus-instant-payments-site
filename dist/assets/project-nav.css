@@ -1,0 +1,18 @@
+forus-project-navigation { display: block; background: #111a2e; color: #fff; font: 700 12px/1.4 Montserrat, Arial, sans-serif; }
+forus-project-navigation .project-nav {
+  position: static; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start;
+  gap: 0 20px; width: min(1240px, 90%); margin: auto; padding: 0; background: transparent; box-shadow: none; border: 0;
+}
+forus-project-navigation .project-nav a {
+  position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0;
+  color: #d7ddfa; font: inherit; white-space: nowrap; text-decoration: none;
+}
+forus-project-navigation .project-nav a[aria-current="true"] { color: white; box-shadow: inset 0 -2px #d7ddfa; }
+forus-project-navigation .project-nav a:hover { color: white; text-decoration: underline; text-underline-offset: .25em; }
+forus-project-navigation .project-nav a:focus-visible { outline: 2px solid #d7ddfa; outline-offset: -2px; }
+forus-project-navigation .project-nav [data-project-back] { margin-inline-start: auto; }
+forus-project-navigation .project-nav [hidden] { display: none; }
+@media(max-width: 560px) {
+  forus-project-navigation .project-nav { gap: 0 16px; }
+  forus-project-navigation .project-nav [data-project-back] { margin-inline-start: 0; }
+}
