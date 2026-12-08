@@ -1,23 +1,23 @@
 /* Research uses the initiative shell; only editorial layouts are defined here. */
-.contents { padding: 1rem 0 1rem 2rem; border-left: 1px solid #698d7c }
+.contents { padding: 1rem 0 1rem 2rem; border-left: 1px solid var(--rule) }
 .contents a { display: block; width: fit-content; margin: .7rem 0 }
 .research .section, .global-band { padding: clamp(3rem, 6vw, 5.5rem) 0 }
-.research .alt, .global-band { background: #e4ebe3 }
-.research .dark { background: var(--green); color: white }
-.dark .kicker, .dark .step strong { color: var(--gold) }
+.research .alt, .global-band { background: var(--paper) }
+.research .dark { background: var(--navy); color: white }
+.dark .kicker, .dark .step strong { color: var(--accent-light) }
 .research .section .intro { color: var(--ink); max-width: 72ch }
 .section-head, .two, .global-layout, .country { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 5vw, 5rem) }
 .section-head { align-items: end; margin-bottom: 2.4rem }
 .section-head p, .global-layout p { max-width: 66ch }
 .grid, .journey, .resources { display: grid; gap: 1.5rem; grid-template-columns: repeat(3, minmax(0,1fr)) }
 .journey { grid-template-columns: repeat(auto-fit,minmax(155px,1fr)) }
-.card, .step, .model, .feature, .country, .resource { border-top: 1px solid #698d7c; padding-top: 1rem }
+.card, .step, .model, .feature, .country, .resource { border-top: 1px solid var(--rule); padding-top: 1rem }
 .feature + .feature { margin-top: 1.5rem }
 .research h3 { font-size: 1.3rem; line-height: 1.3; margin: .6rem 0 }
 .research ul { padding-left: 1.2rem }
 .research li { margin-bottom: .5rem }
 .num, .country-code { font-size: .78rem; letter-spacing: .12em; font-weight: 700 }
-.quote, .country-name, .global-number { font-family: Georgia,serif; line-height: 1.12; letter-spacing: -.035em }
+.quote, .country-name, .global-number { font-family: inherit; font-weight: 700; line-height: 1.12; letter-spacing: -.035em }
 .quote { font-size: 1.7rem; margin-top: 2rem }
 .global-number { font-size: clamp(4rem, 10vw, 8rem) }
 .global-layout { grid-template-columns: 1fr 2fr }
@@ -27,13 +27,13 @@
 .country { grid-template-columns: 1fr 2fr; margin-top: 2rem; padding-top: 1.7rem; scroll-margin-top: 1rem }
 .country-name { font-size: clamp(2rem,4vw,3.2rem); margin: .5rem 0 }
 .tag, .pill { display: inline-block; background: var(--paper); border: 1px solid var(--line); padding: .18rem .65rem; margin: .2rem .2rem .2rem 0; border-radius: 4px }
-.note { font-size: .9rem; color: #465d54 }
+.note { font-size: .9rem; color: var(--muted) }
 .resources { grid-template-columns: repeat(2,minmax(0,1fr)) }
 .resource { display: flex; justify-content: space-between; gap: 1rem; text-decoration: none }
 .resource:hover strong { text-decoration: underline }
 .resource small { margin-top: .15rem }
 @media(max-width:800px) {
  .section-head, .two, .global-layout, .country { grid-template-columns: 1fr; gap: 1rem }
- .contents { margin-top: 1.4rem; padding: 1.2rem 0 0; border-left: 0; border-top: 1px solid #698d7c }
+ .contents { margin-top: 1.4rem; padding: 1.2rem 0 0; border-left: 0; border-top: 1px solid var(--rule) }
  .grid, .resources { grid-template-columns: 1fr }
 }
